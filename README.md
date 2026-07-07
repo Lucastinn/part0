@@ -1,1 +1,1 @@
-
+Repository for the www.fullstackopen.com programming course.
